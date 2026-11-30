@@ -40,7 +40,6 @@ import {
   CompanyMatchResponse,
   CompanyRetrieveMissingCompanyInvestigationResponse,
   CompanyRetrieveResponse,
-  CountryEnum,
   IndustryCode,
   PortfolioCompanyDetail,
   Registration,
@@ -849,7 +848,6 @@ export declare namespace BusinessRadar {
   export {
     Companies as Companies,
     type BlankEnum as BlankEnum,
-    type CountryEnum as CountryEnum,
     type IndustryCode as IndustryCode,
     type PortfolioCompanyDetail as PortfolioCompanyDetail,
     type Registration as Registration,

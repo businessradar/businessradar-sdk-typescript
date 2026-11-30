@@ -4,7 +4,6 @@ export * from './shared';
 export {
   Companies,
   type BlankEnum,
-  type CountryEnum,
   type IndustryCode,
   type PortfolioCompanyDetail,
   type Registration,
