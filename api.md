@@ -55,7 +55,6 @@ Methods:
 Types:
 
 - <code><a href="./src/resources/companies.ts">BlankEnum</a></code>
-- <code><a href="./src/resources/companies.ts">CountryEnum</a></code>
 - <code><a href="./src/resources/companies.ts">IndustryCode</a></code>
 - <code><a href="./src/resources/companies.ts">PortfolioCompanyDetail</a></code>
 - <code><a href="./src/resources/companies.ts">Registration</a></code>
