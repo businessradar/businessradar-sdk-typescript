@@ -7,7 +7,6 @@ export {
   type LanguageEnum,
   type ArticleCreateFeedbackResponse,
   type ArticleListSavedArticleFiltersResponse,
-  type ArticleRetrieveRelatedResponse,
   type ArticleRetrieveSavedArticleFilterResponse,
   type ArticleListParams,
   type ArticleCreateFeedbackParams,
