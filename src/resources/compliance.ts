@@ -123,6 +123,8 @@ export interface ComplianceEntityRetrieve {
 
   external_id: string;
 
+  identifiers: Array<ComplianceEntityRetrieve.Identifier>;
+
   name: string;
 
   sanction_monitoring_enabled: boolean;
@@ -133,7 +135,15 @@ export interface ComplianceEntityRetrieve {
 
   date_of_birth?: string | null;
 
+  first_name?: string | null;
+
   gender?: 'male' | 'female' | '' | null;
+
+  last_name?: string | null;
+
+  middle_name?: string | null;
+
+  place_of_birth?: string | null;
 
   /**
    * - `on_hold` - On Hold
@@ -203,6 +213,29 @@ export namespace ComplianceEntityRetrieve {
 
       mrcCode: string;
     }
+  }
+
+  /**
+   * Compliance entity identifier serializer.
+   */
+  export interface Identifier {
+    created_at: string;
+
+    entity: string;
+
+    external_id: string;
+
+    /**
+     * - `IMO` - Imo
+     * - `MMSI` - Mmsi
+     * - `COMPANY_NUMBER` - Company Number
+     * - `TAX_ID` - Tax Id
+     */
+    scheme: 'IMO' | 'MMSI' | 'COMPANY_NUMBER' | 'TAX_ID';
+
+    updated_at: string;
+
+    value: string;
   }
 }
 
@@ -2497,9 +2530,31 @@ export namespace ComplianceCreateParams {
 
     first_name?: string | null;
 
+    /**
+     * Identifiers (e.g. IMO, MMSI) for the compliance entity.
+     */
+    identifiers?: Array<Entity.Identifier>;
+
     last_name?: string | null;
 
     middle_name?: string | null;
+  }
+
+  export namespace Entity {
+    /**
+     * Compliance entity identifier serializer.
+     */
+    export interface Identifier {
+      /**
+       * - `IMO` - Imo
+       * - `MMSI` - Mmsi
+       * - `COMPANY_NUMBER` - Company Number
+       * - `TAX_ID` - Tax Id
+       */
+      scheme: 'IMO' | 'MMSI' | 'COMPANY_NUMBER' | 'TAX_ID';
+
+      value: string;
+    }
   }
 }
 
