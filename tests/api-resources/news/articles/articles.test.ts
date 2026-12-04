@@ -102,8 +102,10 @@ describe('resource articles', () => {
   });
 
   // Mock server tests are disabled
-  test.skip('retrieveRelated', async () => {
-    const responsePromise = client.news.articles.retrieveRelated('182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e');
+  test.skip('retrieveSavedArticleFilter', async () => {
+    const responsePromise = client.news.articles.retrieveSavedArticleFilter(
+      '182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e',
+    );
     const rawResponse = await responsePromise.asResponse();
     expect(rawResponse).toBeInstanceOf(Response);
     const response = await responsePromise;

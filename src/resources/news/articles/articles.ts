@@ -76,16 +76,6 @@ export class Articles extends APIResource {
   }
 
   /**
-   * ### Find Related Articles
-   *
-   * Retrieve a list of articles that are semantically similar to the specified
-   * article, ranked by similarity distance.
-   */
-  retrieveRelated(articleID: string, options?: RequestOptions): APIPromise<ArticleRetrieveRelatedResponse> {
-    return this._client.get(path`/ext/v3/articles/${articleID}/related/`, options);
-  }
-
-  /**
    * ### Saved Article Filter
    *
    * Retrieve a saved article filter of the current profile, including the filters
@@ -1303,32 +1293,6 @@ export interface ArticleListSavedArticleFiltersResponse {
   name: string;
 }
 
-export type ArticleRetrieveRelatedResponse =
-  Array<ArticleRetrieveRelatedResponse.ArticleRetrieveRelatedResponseItem>;
-
-export namespace ArticleRetrieveRelatedResponse {
-  /**
-   * ### Related Article
-   *
-   * An article that is semantically related to another, including a distance score
-   * indicating the degree of similarity.
-   */
-  export interface ArticleRetrieveRelatedResponseItem {
-    /**
-     * ### Article
-     *
-     * The primary data structure for news articles. It provides comprehensive data,
-     * including: - Metadata (URLs, publication dates, languages, countries) - Content
-     * (titles, snippets, summaries - both original and translated) - Relationships
-     * (source, related companies, categories) - Analysis (sentiment, clustering
-     * status)
-     */
-    article: ArticlesAPI.Article;
-
-    distance: number;
-  }
-}
-
 /**
  * ### Saved Article Filter Detail
  *
@@ -1499,7 +1463,6 @@ export declare namespace Articles {
     type LanguageEnum as LanguageEnum,
     type ArticleCreateFeedbackResponse as ArticleCreateFeedbackResponse,
     type ArticleListSavedArticleFiltersResponse as ArticleListSavedArticleFiltersResponse,
-    type ArticleRetrieveRelatedResponse as ArticleRetrieveRelatedResponse,
     type ArticleRetrieveSavedArticleFilterResponse as ArticleRetrieveSavedArticleFilterResponse,
     type ArticlesNextKey as ArticlesNextKey,
     type ArticleListSavedArticleFiltersResponsesNextKey as ArticleListSavedArticleFiltersResponsesNextKey,
