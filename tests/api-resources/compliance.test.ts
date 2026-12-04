@@ -33,6 +33,8 @@ describe('resource compliance', () => {
           entities: [
             {
               name: 'x',
+              address_locality: 'address_locality',
+              address_region: 'address_region',
               aliases: ['x'],
               country: 'AF',
               date_of_birth: 'date_of_birth',
@@ -41,6 +43,8 @@ describe('resource compliance', () => {
               identifiers: [{ scheme: 'IMO', value: 'x' }],
               last_name: 'last_name',
               middle_name: 'middle_name',
+              postal_code: 'postal_code',
+              street_address: 'street_address',
             },
           ],
           name: 'name',

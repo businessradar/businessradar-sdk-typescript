@@ -131,6 +131,10 @@ export interface ComplianceEntityRetrieve {
 
   ubo: Ubo | null;
 
+  address_locality?: string | null;
+
+  address_region?: string | null;
+
   country?: string | null;
 
   date_of_birth?: string | null;
@@ -145,6 +149,8 @@ export interface ComplianceEntityRetrieve {
 
   place_of_birth?: string | null;
 
+  postal_code?: string | null;
+
   /**
    * - `on_hold` - On Hold
    * - `queued` - Queued
@@ -154,6 +160,8 @@ export interface ComplianceEntityRetrieve {
    * - `failed` - Failed
    */
   status?: 'on_hold' | 'queued' | 'in_progress' | 'completed' | 'skipped' | 'failed';
+
+  street_address?: string | null;
 }
 
 export namespace ComplianceEntityRetrieve {
@@ -2002,6 +2010,10 @@ export namespace ComplianceCreateParams {
   export interface Entity {
     name: string;
 
+    address_locality?: string | null;
+
+    address_region?: string | null;
+
     /**
      * Alternative names or aliases for the compliance entity.
      */
@@ -2538,6 +2550,10 @@ export namespace ComplianceCreateParams {
     last_name?: string | null;
 
     middle_name?: string | null;
+
+    postal_code?: string | null;
+
+    street_address?: string | null;
   }
 
   export namespace Entity {
