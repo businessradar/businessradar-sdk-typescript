@@ -921,6 +921,14 @@ export interface ComplianceListResultsResponse {
    */
   is_cluster_head: boolean;
 
+  /**
+   * Adverse media keyword this hit was found on (lowercase): the first keyword the
+   * compliance API highlighted in the title, else the snippet. Null for
+   * non-adverse-media results and for hits without a highlighted keyword (e.g.
+   * enforcement and ICIJ sources).
+   */
+  matched_keyword: string | null;
+
   name: string;
 
   pep_roles: Array<string> | null;
