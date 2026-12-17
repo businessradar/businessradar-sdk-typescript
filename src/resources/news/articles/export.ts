@@ -108,13 +108,13 @@ export interface ArticleFilters {
 
   companies?: Array<string> | null;
 
+  company_ids?: Array<string> | null;
+
   countries?: Array<string> | null;
 
   disable_company_article_deduplication?: boolean;
 
-  duns_numbers?: Array<string> | null;
-
-  global_ultimates?: Array<string> | null;
+  global_ultimate_ids?: Array<string> | null;
 
   include_clustered_articles?: boolean;
 
@@ -187,13 +187,13 @@ export namespace ExportCreateParams {
 
     companies?: Array<string> | null;
 
+    company_ids?: Array<string> | null;
+
     countries?: Array<string> | null;
 
     disable_company_article_deduplication?: boolean;
 
-    duns_numbers?: Array<string> | null;
-
-    global_ultimates?: Array<string> | null;
+    global_ultimate_ids?: Array<string> | null;
 
     include_clustered_articles?: boolean;
 

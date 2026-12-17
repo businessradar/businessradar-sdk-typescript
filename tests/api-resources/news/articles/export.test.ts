@@ -30,10 +30,10 @@ describe('resource export', () => {
       filters: {
         categories: ['182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e'],
         companies: ['182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e'],
+        company_ids: ['xxxxxxxx'],
         countries: ['xx'],
         disable_company_article_deduplication: true,
-        duns_numbers: ['xxxxxxxx'],
-        global_ultimates: ['xxxxxxxx'],
+        global_ultimate_ids: ['xxxxxxxx'],
         include_clustered_articles: true,
         industries: ['x'],
         is_material: true,
