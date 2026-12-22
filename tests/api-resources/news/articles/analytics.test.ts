@@ -33,6 +33,7 @@ describe('resource analytics', () => {
           duns_number: ['string'],
           global_ultimate: ['string'],
           include_clustered_articles: true,
+          include_clustered_companies: true,
           interval: 'day',
           is_material: true,
           language: ['string'],

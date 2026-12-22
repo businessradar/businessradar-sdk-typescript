@@ -33,6 +33,7 @@ describe('resource articles', () => {
           duns_number: ['string'],
           global_ultimate: ['string'],
           include_clustered_articles: true,
+          include_clustered_companies: true,
           is_material: true,
           language: ['string'],
           max_creation_date: '2019-12-27T18:11:19.117Z',
