@@ -517,6 +517,8 @@ export namespace Article {
      */
     company: CompanyArticle.Company;
 
+    via_sub_article: string | null;
+
     sentiment?: number | null;
 
     snippet?: string | null;
@@ -1350,6 +1352,13 @@ export interface ArticleListParams extends NextKeyParams {
    * Include articles that are part of a cluster (reprints or similar articles).
    */
   include_clustered_articles?: boolean;
+
+  /**
+   * Beta, may change or be removed. Also return companies that are only linked to a
+   * duplicate (clustered) article, once per company. Their `company_articles` entry
+   * carries `via_sub_article` with that duplicate's external_id.
+   */
+  include_clustered_companies?: boolean;
 
   /**
    * Filter by materiality flag (relevance to business risk).

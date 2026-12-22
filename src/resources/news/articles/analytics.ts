@@ -76,6 +76,13 @@ export interface AnalyticsGetCountByDateParams {
   include_clustered_articles?: boolean;
 
   /**
+   * Beta, may change or be removed. Also return companies that are only linked to a
+   * duplicate (clustered) article, once per company. Their `company_articles` entry
+   * carries `via_sub_article` with that duplicate's external_id.
+   */
+  include_clustered_companies?: boolean;
+
+  /**
    * The time interval for aggregation.
    */
   interval?: 'day' | 'month' | 'week' | 'year';
