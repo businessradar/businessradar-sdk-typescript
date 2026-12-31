@@ -74,7 +74,7 @@ export interface CompanyListResponse {
    * ### Company List
    *
    * Provides a detailed overview of a company, including identification, contact
-   * info, and aggregated news/review metrics.
+   * info, and aggregated news metrics.
    */
   company: CompanyListResponse.Company;
 
@@ -91,7 +91,7 @@ export namespace CompanyListResponse {
    * ### Company List
    *
    * Provides a detailed overview of a company, including identification, contact
-   * info, and aggregated news/review metrics.
+   * info, and aggregated news metrics.
    */
   export interface Company {
     /**
@@ -642,22 +642,22 @@ export namespace CompanyListResponse {
     linkedin_url?: string | null;
 
     /**
-     * Amount of publications available
+     * @deprecated Deprecated, always 0.
      */
     publication_count?: number;
 
     /**
-     * Amount of reports available
+     * @deprecated Deprecated, always 0.
      */
     report_count?: number;
 
     /**
-     * Average review score
+     * @deprecated Deprecated, always null.
      */
     review_average_score?: number | null;
 
     /**
-     * Amount of reviews available
+     * @deprecated Deprecated, always 0.
      */
     review_count?: number;
 

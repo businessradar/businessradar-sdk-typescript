@@ -1393,8 +1393,7 @@ export interface RegistrationRequest {
  * This data includes: - Basic info (name, country, website) - Identification
  * (DUNS, external ID, registration numbers) - Industry classifications -
  * Geographical data (address, coordinates) - Social and online presence - Summary
- * metrics (article count, review scores, etc.) - Corporate linkage (global and
- * domestic ultimate)
+ * metrics (article count, etc.) - Corporate linkage (global and domestic ultimate)
  */
 export interface CompanyRetrieveResponse {
   /**
@@ -2220,22 +2219,22 @@ export interface CompanyRetrieveResponse {
   linkedin_url?: string | null;
 
   /**
-   * Amount of publications available
+   * @deprecated Deprecated, always 0.
    */
   publication_count?: number;
 
   /**
-   * Amount of reports available
+   * @deprecated Deprecated, always 0.
    */
   report_count?: number;
 
   /**
-   * Average review score
+   * @deprecated Deprecated, always null.
    */
   review_average_score?: number | null;
 
   /**
-   * Amount of reviews available
+   * @deprecated Deprecated, always 0.
    */
   review_count?: number;
 
