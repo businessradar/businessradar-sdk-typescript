@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.15.0](https://github.com/businessradar/businessradar-sdk-typescript/compare/v0.14.0...v0.15.0) (2027-01-01)
+
+
+### Features
+
+* sync API from production ([#62](https://github.com/businessradar/businessradar-sdk-typescript/issues/62)) ([e6228df](https://github.com/businessradar/businessradar-sdk-typescript/commit/e6228df06db58e695375fb5e3b6e52791379dde5))
+* sync API from production ([#63](https://github.com/businessradar/businessradar-sdk-typescript/issues/63)) ([2bc07b8](https://github.com/businessradar/businessradar-sdk-typescript/commit/2bc07b869defa4bb519a9b7e2a3593a8eb82332c))
+
 ## [0.14.0](https://github.com/businessradar/businessradar-sdk-typescript/compare/v0.13.0...v0.14.0) (2026-12-22)
 
 
